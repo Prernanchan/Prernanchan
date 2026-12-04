@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Prerna Pandey, Software Engineer at LiveRamp. Tools: Python, C++, TypeScript, Next.js, React, FastAPI, LangGraph, TensorFlow, Docker, Postgres, Supabase, Git" />
+  <img src="assets/header.svg" width="100%" alt="Prerna Pandey, Software Engineer at LiveRamp. Tools: Python, C++, TypeScript, JavaScript, Next.js, React, Tailwind, Supabase, Postgres, SQLite, FastAPI, scikit-learn, TensorFlow, Docker, Git, GitHub, Vercel, VS Code" />
 </p>
 
 <p align="center">
@@ -94,12 +94,6 @@ I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circ
 </details>
 
 ---
-
-### 🛠️ Tools I work with
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,nextjs,react,tailwind,supabase,postgres,sqlite,fastapi,sklearn,tensorflow,docker,git,github,vercel,vscode&perline=9" alt="Skills" />
-</p>
 
 **Currently learning:** LangGraph agents · Apache Airflow · Docker · system design
 
