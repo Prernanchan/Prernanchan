@@ -2,17 +2,17 @@
 <style>
 .n{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:600;fill:#f0f6fc;letter-spacing:-.3px}
 .r{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:14px;fill:#8b949e}
-.p{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:13px;fill:#56d364}
+.p{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:13px;fill:#58a6ff}
 .h{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:12px;fill:#6e7681}
 .t{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;font-size:13px;fill:#c9d1d9;opacity:0;animation:in .4s ease forwards}
 @keyframes in{to{opacity:1}}
 .c{animation:b 1.1s steps(1) infinite} @keyframes b{50%{opacity:0}}
 </style>
 <rect x="1" y="1" width="838" height="138" rx="10" fill="#0d1117" stroke="#30363d"/>
-<rect x="1" y="24" width="3" height="92" fill="#56d364"/>
+<rect x="1" y="24" width="3" height="92" fill="#58a6ff"/>
 <text x="36" y="44" class="p">$ whoami</text>
 <text x="36" y="84" class="n">Prerna Pandey</text>
-<rect x="238" y="62" width="2" height="26" fill="#56d364" class="c"/>
+<rect x="238" y="62" width="2" height="26" fill="#58a6ff" class="c"/>
 <text x="36" y="112" class="r">software engineer @ liveramp</text>
 <line x1="540" y1="28" x2="540" y2="112" stroke="#21262d"/>
 <text x="804" y="30" text-anchor="end" class="h">// tools i work with</text>
