@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://knowledge-hub-prepandey.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Techie+girl+%40+LiveRamp;M.Tech+%40+IIIT+Allahabad+'24;Building+AI+agents+and+full-stack+apps;Electrical+engineering+→+data+→+AI;Writing+what+I+learn+in+my+Knowledge+Hub;Currently%3A+a+DSA+tutor+agent+on+Telegram" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+→+prompt+→+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+'24;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
   </a>
 </p>
 
@@ -20,10 +20,10 @@
 
 ### 👩‍💻 About me
 
-A **techie girl** who started out with circuits and semiconductors and found her way to **data, AI and intelligent agents**. I like taking an idea all the way from a sketch to something people can actually use.
+**Software Engineer at LiveRamp** and a techie girl who started out with circuits and semiconductors, then found her way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
 
 - 🎓 **B.Tech** from **SRMIST**, then **M.Tech** from **IIIT Allahabad** (class of '24)
-- 💼 Career so far: **Battery IQ** → **Micron** → now at **LiveRamp**
+- 💼 Career so far: **Battery IQ** → **Micron** → now **Software Engineer @ LiveRamp**
 - 🗂️ Everything I build and learn lives in my project hub, the **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🤖 Building **AI agents** and the apps around them, end to end
 - 🧠 Sharpening **data structures & algorithms**, one day at a time
@@ -31,16 +31,25 @@ A **techie girl** who started out with circuits and semiconductors and found her
 
 <br clear="right" />
 
+```python
+class Prerna:
+    role        = "Software Engineer @ LiveRamp"
+    journey     = ["SRMIST · B.Tech", "IIIT Allahabad · M.Tech '24",
+                   "Battery IQ", "Micron", "LiveRamp"]
+    building    = ["AI agents", "a DSA tutor on Telegram", "my Knowledge Hub"]
+    workflow    = "idea → prompt → ship → refine → repeat"
+    pair_coder  = "AI, always"
+    fuel        = ["music", "books", "travel", "curiosity"]
+
+    def status(self):
+        return "vibe coding 🎧✨"
+```
+
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-SRMIST-0f766e?style=flat-square" alt="B.Tech at SRMIST" />
-  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
-  <img src="https://img.shields.io/badge/M.Tech%20'24-IIIT%20Allahabad-0f766e?style=flat-square" alt="M.Tech at IIIT Allahabad, 2024" />
-  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
-  <img src="https://img.shields.io/badge/Battery%20IQ-0f766e?style=flat-square" alt="Battery IQ" />
-  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
-  <img src="https://img.shields.io/badge/Micron-0f766e?style=flat-square" alt="Micron" />
-  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
-  <img src="https://img.shields.io/badge/Now-LiveRamp-14b8a6?style=flat-square" alt="Now at LiveRamp" />
+  <img src="https://img.shields.io/badge/status-shipping-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
+  <img src="https://img.shields.io/badge/mode-vibe%20coding-14b8a6?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
+  <img src="https://img.shields.io/badge/pair%20programmer-AI-0f766e?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
+  <img src="https://img.shields.io/badge/soundtrack-on-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="soundtrack: on" />
 </p>
 
 ---
