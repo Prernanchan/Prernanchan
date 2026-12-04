@@ -14,6 +14,8 @@
 
 ---
 
+<img align="right" src="assets/coder-pup.svg" width="290" alt="A puppy in glasses typing on a laptop next to a cup of coffee" />
+
 ### 👩‍💻 About me
 
 I'm a **Software Engineer at LiveRamp**, a techie who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
@@ -24,9 +26,7 @@ I'm a **Software Engineer at LiveRamp**, a techie who started out with circuits 
 - 🤖 Building **AI agents** and the apps around them, end to end
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
 
-<p align="center">
-  <img src="assets/dogs.svg" width="100%" alt="Two pixel puppies playing catch with a ball" />
-</p>
+<br clear="right" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-shipping-1f6feb?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
