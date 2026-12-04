@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://knowledge-hub-prepandey.vercel.app"><img src="https://img.shields.io/badge/Knowledge%20Hub-Read%20my%20notes-0d1117?style=for-the-badge&logo=vercel&logoColor=56D364" alt="Knowledge Hub" /></a>
+  <a href="https://knowledge-hub-prepandey.vercel.app"><img src="https://img.shields.io/badge/Knowledge%20Hub-Read%20my%20notes-0d1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" alt="Knowledge Hub" /></a>
   <a href="https://www.linkedin.com/in/prernapandey16/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="mailto:prernapstudy@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Prernanchan&label=profile%20views&color=238636&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Prernanchan&label=profile%20views&color=1f6feb&style=flat-square" alt="Profile views" />
 </p>
 
 ---
@@ -25,10 +25,10 @@ I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circ
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-shipping-238636?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
-  <img src="https://img.shields.io/badge/mode-vibe%20coding-238636?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
-  <img src="https://img.shields.io/badge/pair%20programmer-AI-238636?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
-  <img src="https://img.shields.io/badge/soundtrack-on-238636?style=for-the-badge&labelColor=0d1117" alt="soundtrack: on" />
+  <img src="https://img.shields.io/badge/status-shipping-1f6feb?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
+  <img src="https://img.shields.io/badge/mode-vibe%20coding-1f6feb?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
+  <img src="https://img.shields.io/badge/pair%20programmer-AI-1f6feb?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
+  <img src="https://img.shields.io/badge/soundtrack-on-1f6feb?style=for-the-badge&labelColor=0d1117" alt="soundtrack: on" />
 </p>
 
 ---
