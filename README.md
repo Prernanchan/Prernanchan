@@ -16,7 +16,7 @@
 
 ### 👩‍💻 About me
 
-I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
+I'm a **Software Engineer at LiveRamp**, a techie who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
 
 - 💼 Career so far: **Battery IQ** → **Micron** → now **Software Engineer @ LiveRamp**
 - 🎓 **M.Tech**, IIIT Allahabad ('24) · **B.Tech**, SRMIST
