@@ -105,10 +105,6 @@ I work in tech, with a background that spans **electrical engineering, electroni
   <img src="https://github-readme-streak-stats.herokuapp.com?user=Prernanchan&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Prernanchan/Prernanchan/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
-</p>
-
 ---
 
 <p align="center">
