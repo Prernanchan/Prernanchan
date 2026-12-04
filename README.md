@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://knowledge-hub-prepandey.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Building+AI+agents+and+full-stack+apps;Electrical+engineering+→+data+→+AI;Writing+what+I+learn+in+my+Knowledge+Hub;Currently%3A+a+DSA+tutor+agent+on+Telegram" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Techie+girl+%40+LiveRamp;M.Tech+%40+IIIT+Allahabad+'24;Building+AI+agents+and+full-stack+apps;Electrical+engineering+→+data+→+AI;Writing+what+I+learn+in+my+Knowledge+Hub;Currently%3A+a+DSA+tutor+agent+on+Telegram" alt="Typing intro" />
   </a>
 </p>
 
@@ -16,14 +16,32 @@
 
 ---
 
-### 🌱 About me
+<img align="right" src="assets/prerna.png" width="240" alt="Prerna smiling by a window" />
 
-I work in tech, with a background that spans **electrical engineering, electronics, semiconductors, data, AI and intelligent agents**.
+### 👩‍💻 About me
 
+A **techie girl** who started out with circuits and semiconductors and found her way to **data, AI and intelligent agents**. I like taking an idea all the way from a sketch to something people can actually use.
+
+- 🎓 **B.Tech** from **SRMIST**, then **M.Tech** from **IIIT Allahabad** (class of '24)
+- 💼 Career so far: **Battery IQ** → **Micron** → now at **LiveRamp**
+- 🗂️ Everything I build and learn lives in my project hub, the **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🤖 Building **AI agents** and the apps around them, end to end
-- 📝 Documenting everything I learn in my **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🧠 Sharpening **data structures & algorithms**, one day at a time
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
+
+<br clear="right" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-SRMIST-0f766e?style=flat-square" alt="B.Tech at SRMIST" />
+  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/M.Tech%20'24-IIIT%20Allahabad-0f766e?style=flat-square" alt="M.Tech at IIIT Allahabad, 2024" />
+  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Battery%20IQ-0f766e?style=flat-square" alt="Battery IQ" />
+  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Micron-0f766e?style=flat-square" alt="Micron" />
+  <img src="https://img.shields.io/badge/→-2dd4bf?style=flat-square" alt="" />
+  <img src="https://img.shields.io/badge/Now-LiveRamp-14b8a6?style=flat-square" alt="Now at LiveRamp" />
+</p>
 
 ---
 
