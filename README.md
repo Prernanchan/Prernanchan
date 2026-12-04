@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=200&section=header&text=Hi,%20I'm%20Prerna%20👋&fontSize=44&fontColor=56D364&fontAlignY=36&desc=%3E%20a%20little%20lost,%20a%20lot%20curious_&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Prerna" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=130&section=header&text=Hi,%20I'm%20Prerna%20👋&fontSize=30&fontColor=56D364&fontAlignY=34&desc=%3E%20a%20little%20lost,%20a%20lot%20curious_&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Prerna" />
 </p>
 
 <p align="center">
@@ -24,13 +24,11 @@
 
 I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
 
+- 💼 Career so far: **Battery IQ** → **Micron** → now **Software Engineer @ LiveRamp**
+- 🎓 **M.Tech**, IIIT Allahabad ('24) · **B.Tech**, SRMIST
 - 🗂️ Everything I build and learn lives in my project hub, the **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🤖 Building **AI agents** and the apps around them, end to end
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
-
-<p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal card: Software Engineer @ LiveRamp, M.Tech IIIT Allahabad '24, B.Tech SRMIST, Battery IQ → Micron → LiveRamp" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-shipping-238636?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
