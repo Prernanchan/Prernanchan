@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=130&section=header&text=Hi,%20I'm%20Prerna%20👋&fontSize=30&fontColor=56D364&fontAlignY=34&desc=%3E%20a%20little%20lost,%20a%20lot%20curious_&descSize=14&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Prerna" />
-</p>
-
-<p align="center">
-  <a href="https://knowledge-hub-prepandey.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=56D364&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+%E2%86%92+prompt+%E2%86%92+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+%2724;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
-  </a>
+  <img src="assets/header.svg" width="100%" alt="Prerna Pandey, Software Engineer at LiveRamp. Tools: Python, C++, TypeScript, Next.js, React, FastAPI, LangGraph, TensorFlow, Docker, Postgres, Supabase, Git" />
 </p>
 
 <p align="center">
