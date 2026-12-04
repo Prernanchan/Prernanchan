@@ -1,17 +1,21 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2dd4bf&height=200&section=header&text=Hi,%20I'm%20Prerna%20👋&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=A%20little%20lost,%20a%20lot%20curious&descSize=18&descAlignY=58" width="100%" alt="Hi, I'm Prerna" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:161b22&height=200&section=header&text=Hi,%20I'm%20Prerna%20👋&fontSize=44&fontColor=56D364&fontAlignY=36&desc=%3E%20a%20little%20lost,%20a%20lot%20curious_&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Prerna" />
 </p>
 
 <p align="center">
   <a href="https://knowledge-hub-prepandey.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+→+prompt+→+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+'24;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=56D364&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+→+prompt+→+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+'24;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://knowledge-hub-prepandey.vercel.app"><img src="https://img.shields.io/badge/Knowledge%20Hub-Read%20my%20notes-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Knowledge Hub" /></a>
-  <a href="https://www.linkedin.com/in/prernapandey16/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:prernapstudy@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://knowledge-hub-prepandey.vercel.app"><img src="https://img.shields.io/badge/Knowledge%20Hub-Read%20my%20notes-0d1117?style=for-the-badge&logo=vercel&logoColor=56D364" alt="Knowledge Hub" /></a>
+  <a href="https://www.linkedin.com/in/prernapandey16/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
+  <a href="mailto:prernapstudy@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Prernanchan&label=profile%20views&color=238636&style=flat-square" alt="Profile views" />
 </p>
 
 ---
@@ -26,30 +30,19 @@
 - 💼 Career so far: **Battery IQ** → **Micron** → now **Software Engineer @ LiveRamp**
 - 🗂️ Everything I build and learn lives in my project hub, the **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🤖 Building **AI agents** and the apps around them, end to end
-- 🧠 Sharpening **data structures & algorithms**, one day at a time
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
 
 <br clear="right" />
 
-```python
-class Prerna:
-    role        = "Software Engineer @ LiveRamp"
-    journey     = ["SRMIST · B.Tech", "IIIT Allahabad · M.Tech '24",
-                   "Battery IQ", "Micron", "LiveRamp"]
-    building    = ["AI agents", "a DSA tutor on Telegram", "my Knowledge Hub"]
-    workflow    = "idea → prompt → ship → refine → repeat"
-    pair_coder  = "AI, always"
-    fuel        = ["music", "books", "travel", "curiosity"]
-
-    def status(self):
-        return "vibe coding 🎧✨"
-```
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal card: Software Engineer @ LiveRamp, M.Tech IIIT Allahabad '24, B.Tech SRMIST, Battery IQ → Micron → LiveRamp" />
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-shipping-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
-  <img src="https://img.shields.io/badge/mode-vibe%20coding-14b8a6?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
-  <img src="https://img.shields.io/badge/pair%20programmer-AI-0f766e?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
-  <img src="https://img.shields.io/badge/soundtrack-on-2dd4bf?style=for-the-badge&labelColor=0d1117" alt="soundtrack: on" />
+  <img src="https://img.shields.io/badge/status-shipping-238636?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
+  <img src="https://img.shields.io/badge/mode-vibe%20coding-238636?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
+  <img src="https://img.shields.io/badge/pair%20programmer-AI-238636?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
+  <img src="https://img.shields.io/badge/soundtrack-on-238636?style=for-the-badge&labelColor=0d1117" alt="soundtrack: on" />
 </p>
 
 ---
@@ -85,7 +78,7 @@ class Prerna:
       NLP classifier that separates hate speech, offensive language and neutral tweets.
       <br /><br />
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-      <img src="https://img.shields.io/badge/NLP-0f766e?style=flat-square" />
+      <img src="https://img.shields.io/badge/NLP-30363d?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h4>🖼️ <a href="https://github.com/Prernanchan/Image-Inpainting">Image Inpainting</a></h4>
@@ -93,7 +86,7 @@ class Prerna:
       <br /><br />
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-      <img src="https://img.shields.io/badge/Computer%20Vision-0f766e?style=flat-square" />
+      <img src="https://img.shields.io/badge/Computer%20Vision-30363d?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -129,13 +122,17 @@ class Prerna:
 ### 📊 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Prernanchan&theme=dark&hide_border=true&background=0D1117&ring=14B8A6&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Prernanchan&theme=dark&hide_border=true&background=0D1117&ring=56D364&fire=56D364&currStreakLabel=56D364&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
 </p>
 
 ---
 
 <p align="center">
+  <img src="assets/dogs.svg" width="100%" alt="Two pixel dogs chasing a ball" />
+</p>
+
+<p align="center">
   <i>"Maybe learning in public is a way to slow down, stay curious, and find a little more of myself along the way."</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,100:0f766e&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161b22,100:000000&height=100&section=footer" width="100%" alt="" />
