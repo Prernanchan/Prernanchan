@@ -119,14 +119,6 @@
 
 ---
 
-### 📊 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Prernanchan&theme=dark&hide_border=true&background=0D1117&ring=56D364&fire=56D364&currStreakLabel=56D364&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
-</p>
-
----
-
 <p align="center">
   <img src="assets/dogs.svg" width="100%" alt="Two pixel dogs chasing a ball" />
 </p>
