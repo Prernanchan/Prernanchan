@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://knowledge-hub-prepandey.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=56D364&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+→+prompt+→+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+'24;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=56D364&center=true&vCenter=true&width=640&lines=%3E+Software+Engineer+%40+LiveRamp;%3E+vibe+coding%3A+idea+%E2%86%92+prompt+%E2%86%92+ship;%3E+building+AI+agents+that+actually+help;%3E+M.Tech+%40+IIIT+Allahabad+%2724;%3E+now+shipping%3A+a+DSA+tutor+on+Telegram_" alt="Typing intro" />
   </a>
 </p>
 
