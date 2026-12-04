@@ -20,7 +20,7 @@
 
 ---
 
-<img align="right" src="assets/prerna.png" width="240" alt="Prerna smiling by a window" />
+<img align="right" src="assets/prerna.png" width="240" alt="Prerna smiling over her shoulder" />
 
 ### 👩‍💻 About me
 
