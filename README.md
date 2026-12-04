@@ -25,6 +25,10 @@ I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circ
 - 🎧 Off-screen: literature, music, travel, and long conversations with people from different walks of life
 
 <p align="center">
+  <img src="assets/dogs.svg" width="100%" alt="Two pixel puppies playing catch with a ball" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-shipping-1f6feb?style=for-the-badge&labelColor=0d1117" alt="status: shipping" />
   <img src="https://img.shields.io/badge/mode-vibe%20coding-1f6feb?style=for-the-badge&labelColor=0d1117" alt="mode: vibe coding" />
   <img src="https://img.shields.io/badge/pair%20programmer-AI-1f6feb?style=for-the-badge&labelColor=0d1117" alt="pair programmer: AI" />
@@ -98,10 +102,6 @@ I'm a **Software Engineer at LiveRamp**, a techie girl who started out with circ
 **Currently learning:** LangGraph agents · Apache Airflow · Docker · system design
 
 ---
-
-<p align="center">
-  <img src="assets/dogs.svg" width="100%" alt="Two pixel dogs chasing a ball" />
-</p>
 
 <p align="center">
   <i>"Maybe learning in public is a way to slow down, stay curious, and find a little more of myself along the way."</i>
