@@ -52,8 +52,10 @@ I'm a **Software Engineer at LiveRamp**, a techie who started out with circuits 
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <h4>🧑‍🏫 DSA Tutor Agent <sub>🚧 building</sub></h4>
-      A tutor that sends me a DSA lesson every night on Telegram, gives hints when I'm stuck, reviews my code, quizzes me and tracks my weak topics, with a progress dashboard.
+      <h4>🧑‍🏫 <a href="https://github.com/Prernanchan/dsa-tutor-agent">DSA Tutor Agent</a> <sub>🟢 live</sub></h4>
+      A free DSA tutor on Telegram that anyone can use: a daily lesson, hints that nudge instead of spoil, code reviews, quizzes, weak-topic tracking and a private progress dashboard.
+      <br /><br />
+      <a href="https://t.me/Prerna_dsa_tutor_bot"><img src="https://img.shields.io/badge/Try_it_on_Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" /></a>
       <br /><br />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
