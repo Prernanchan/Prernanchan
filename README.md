@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Prerna Pandey: data, AI and intelligent agents. Tools: Python, C++, TypeScript, JavaScript, Next.js, React, Tailwind, Supabase, Postgres, SQLite, FastAPI, scikit-learn, TensorFlow, Docker, Git, GitHub, Vercel, VS Code" />
+  <img src="assets/header.svg" width="100%" alt="Prerna Pandey, Software Engineer. Tools: Python, C++, TypeScript, JavaScript, Next.js, React, Tailwind, Supabase, Postgres, SQLite, FastAPI, scikit-learn, TensorFlow, Docker, Git, GitHub, Vercel, VS Code" />
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 ### 👩‍💻 About me
 
-I'm a techie who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
+I'm a **Software Engineer**, a techie who started out with circuits and semiconductors and found my way to **data, AI and intelligent agents**. My favourite way to work: put the music on, open an AI pair programmer, and take an idea from a sketch to something people can actually use.
 
-- 💼 Career so far: **Battery IQ** → **Micron** → **LiveRamp**
+- 💼 Career so far: **Battery IQ** → **Micron** → now **Software Engineer**
 - 🎓 **M.Tech**, IIIT Allahabad ('24) · **B.Tech**, SRMIST
 - 🗂️ Everything I build and learn lives in my project hub, the **[Knowledge Hub](https://knowledge-hub-prepandey.vercel.app)**
 - 🤖 Building **AI agents** and the apps around them, end to end
